@@ -1,0 +1,7 @@
+V4 - changements
+- Challenges retirés (page, menu, tableau de bord).
+- Test : 3 profils seulement (égalité pour la 3e place : ordre R, I, A, S, E, C).
+- Découvrir : 3 profils (description) > domaines > métiers > lien vers le chatbot > bouton "Valider mon choix".
+  Données des métiers : constante JOBS en haut du bloc Découvrir de modules.js (à relire/compléter).
+- Listes en cartes flex (classe .fl dans style.css).
+Lancer : python3 -m http.server 8002 puis ouvrir http://localhost:8002/inscription.html (pas 0.0.0.0).
