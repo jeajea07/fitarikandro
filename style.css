@@ -173,3 +173,15 @@ ul.chk,ol.chk{list-style:none;padding:0;margin:8px 0 16px;display:flex;flex-wrap
 
 /* Mentors et témoignages : un élément par ligne */
 .pgrid{grid-template-columns:1fr;max-width:480px}
+
+/* Cartes mentors et témoignages compactes : petite photo à gauche, texte à droite */
+.pgrid{grid-template-columns:1fr;max-width:none;gap:10px}
+.pcard{flex-direction:row;align-items:stretch}
+.pcard .ph{flex:none;width:88px;height:auto;min-height:88px;aspect-ratio:auto;align-self:stretch}
+.pcard .phi{font-size:2rem}
+.pcard .pbody{align-items:flex-start;text-align:left;gap:4px;padding:10px 12px;min-width:0;justify-content:center}
+.pcard .pn{font-size:.95rem;line-height:1.25}
+.pcard .pj{font-size:.8rem;line-height:1.35}
+.pcard .tq{margin:2px 0 0;font-size:.85rem;line-height:1.4}
+.pcard .btn2{margin-top:4px;padding:6px 12px;min-height:0;font-size:.8rem}
+@media(min-width:700px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.pcard .ph{width:104px}}
