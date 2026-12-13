@@ -175,7 +175,7 @@ ul.chk,ol.chk{list-style:none;padding:0;margin:8px 0 16px;display:flex;flex-wrap
 .pgrid{grid-template-columns:1fr;max-width:480px}
 
 /* Cartes mentors et témoignages : bloc vertical (photo en haut, infos dessous), avec marges */
-.pgrid{grid-template-columns:1fr;max-width:300px;margin:0 auto 12px;gap:18px;padding:0 8px}
+.pgrid{grid-template-columns:1fr;max-width:360px;margin:0 auto 12px;gap:18px;padding:0 8px}
 .pcard{margin:0 0 4px}
 .pcard .pbody{padding:12px 14px 16px}
-@media(min-width:700px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:640px}}
+@media(min-width:700px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}}
